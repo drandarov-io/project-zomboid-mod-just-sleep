@@ -1,0 +1,27 @@
+{
+    "Sandbox_JustSleepOptions": "Just Sleep",
+
+    "Sandbox_JustSleepIgnoreLastSlept": "Ignore Last Slept",
+    "Sandbox_JustSleepIgnoreLastSlept_tooltip": "Lets you go back to sleep right after waking up. Otherwise the game refuses with \"Can't get back to sleep.\" for up to 1 in-game hour after you woke up.<br>In multiplayer the game only checks this when the server option Sleep Needed is on.",
+
+    "Sandbox_JustSleepIgnorePain": "Ignore Pain",
+    "Sandbox_JustSleepIgnorePain_tooltip": "Lets you sleep while in pain. Otherwise the game refuses with \"Experiencing too much pain to sleep.\" from the second pain moodle level on, unless you are more than 85% tired or took sleeping pills.",
+
+    "Sandbox_JustSleepIgnorePanic": "Ignore Panic",
+    "Sandbox_JustSleepIgnorePanic_tooltip": "Lets you sleep while panicking. Otherwise the game refuses with \"Too panicked to sleep.\" at any panic moodle level, unless you took sleeping pills.",
+
+    "Sandbox_JustSleepIgnoreFatigue": "Ignore Fatigue",
+    "Sandbox_JustSleepIgnoreFatigue_tooltip": "Lets you sleep in a bed or vehicle when you are not tired. Otherwise the game refuses with \"Not tired enough to sleep.\" at 30% fatigue or less.<br>Sleep on Ground is only offered above 90% fatigue, with or without this option.<br>In multiplayer the game only checks this when the server option Sleep Needed is on.",
+
+    "Sandbox_JustSleepIgnoreZombies": "Ignore Zombies Nearby",
+    "Sandbox_JustSleepIgnoreZombies_tooltip": "Lets you sleep while zombies can be seen, are chasing you or are very close. Otherwise the game refuses with \"Not safe to sleep here.\"",
+
+    "Sandbox_JustSleepIgnoreSmell": "Ignore Smell",
+    "Sandbox_JustSleepIgnoreSmell_tooltip": "Lets you sleep in a vehicle while you have the smell moodle. Otherwise the vehicle menu refuses with \"It smells too bad to sleep.\", unless you took sleeping pills.",
+
+    "Sandbox_JustSleepExtraFatigueReduction": "Extra Fatigue Reduction",
+    "Sandbox_JustSleepExtraFatigueReduction_tooltip": "While asleep, fatigue drops by this many percentage points every 10 in-game minutes, on top of the normal recovery.<br>At 25 a player at 100% fatigue is at 0% within 40 in-game minutes.<br>0 turns it off.",
+
+    "Sandbox_JustSleepServerAutoWake": "Auto-Wake in Multiplayer",
+    "Sandbox_JustSleepServerAutoWake_tooltip": "Multiplayer only. Single-player always wakes you up as in vanilla.<br>Off: you sleep until you move, an alarm clock or something else wakes you, or 16 in-game hours have passed, so everyone can wake up together.<br>On: you wake up on your own after the sleep time the game rolled, as in vanilla."
+}

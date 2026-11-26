@@ -1,0 +1,8 @@
+name=Just Sleep
+id=just-sleep
+modversion=2.0.0
+poster=poster.png
+icon=icon.png
+description=Sleep regardless of tiredness, pain, panic, zombies nearby, smell and time since last slept. In multiplayer nobody wakes up on a timer, so you can all wake up together. Every check and the wake-up are sandbox options.
+versionMin=42.0
+url=https://github.com/drandarov-io/project-zomboid-mod-just-sleep

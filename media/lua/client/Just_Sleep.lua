@@ -46,6 +46,8 @@ function ISWorldObjectContextMenu.doSleepOption(context, bed, player, playerObj)
     --end
     -- MOD CHANGE END --
 
+    local tooltipText
+
     if bed then
         local bedType = bed:getProperties():Val("BedType") or "averageBed";
         local bedTypeXln = getTextOrNull("Tooltip_BedType_" .. bedType)
@@ -59,6 +61,7 @@ function ISWorldObjectContextMenu.doSleepOption(context, bed, player, playerObj)
         sleepTooltip:setName(getText("ContextMenu_Sleeping"));
         sleepTooltip.description = tooltipText;
         sleepOption.toolTip = sleepTooltip;
+        sleepOption.notAvailable = false;
     end
 end
 
@@ -142,19 +145,49 @@ function ISWorldObjectContextMenu.onSleepWalkToComplete(player, bed)
     end
 end
 
+--function overrideTrueActions()
+--    if getActivatedMods():contains("TMC_TrueActions") then
+--        --TrueActions.updateSleepOption = ISWorldObjectContextMenu.doSleepOption
+--        require "TrueActionsLogic"
+--
+--        TrueActions.updateSleepOption = function (context, player, item, dirData)
+--            local old_option_update = context:getOptionFromName(getText("ContextMenu_Sleep"))
+--            if old_option_update then
+--                local sleepOption = context:updateOptionTsar(old_option_update.id, old_option_update.name, player, TrueActions.onSleepOnWorldObjectQuickly, item, dirData)
+--                local tooltipText
+--                -- Not tired enough
+--                if bed then
+--                    local bedType = bed:getProperties():Val("BedType") or "averageBed";
+--                    local bedTypeXln = getTextOrNull("Tooltip_BedType_" .. bedType)
+--                    if bedTypeXln then
+--                        tooltipText = getText("Tooltip_BedType", bedTypeXln)
+--                    end
+--                end
+--                if tooltipText then
+--                    local sleepTooltip = ISWorldObjectContextMenu.addToolTip();
+--                    sleepTooltip:setName(getText("ContextMenu_Sleeping"));
+--                    sleepTooltip.description = tooltipText;
+--                    sleepOption.toolTip = sleepTooltip;
+--                end
+--            end
+--        end
+--    end
+--end
 
-function fatigueReduction()
-    -- By how much additional Percentage Points the fatigue will be reduced every 10 in-game minutes asleep
-
-    local fatigueReductionValue = sandboxOptions.fatigueReduction / 100
-    for playerIndex = 0, getNumActivePlayers() - 1 do
-        local player = getSpecificPlayer(playerIndex)
-
-        if player:isAsleep() then
-            player:getStats():setFatigue(player:getStats():getFatigue() - fatigueReductionValue)
-        end
-    end
-end
+--function fatigueReduction()
+--    -- By how much additional Percentage Points the fatigue will be reduced every 10 in-game minutes asleep
+--
+--    local fatigueReductionValue = sandboxOptions.fatigueReduction / 100
+--    for playerIndex = 0, getNumActivePlayers() - 1 do
+--        local player = getSpecificPlayer(playerIndex)
+--
+--        if player:isAsleep() then
+--            player:getStats():setFatigue(player:getStats():getFatigue() - fatigueReductionValue)
+--        end
+--    end
+--end
 
 --if sandboxOptions.enableFatigueReduction:
 --    Events.EveryTenMinutes.Add(additionalFatigueReduction)
+
+--Events.OnGameBoot.Add(overrideTrueActions);

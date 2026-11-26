@@ -1,0 +1,57 @@
+VERSION = 1,
+
+option JustSleep.ignoreLastSlept
+{
+    type = boolean, default = true,
+    page = JustSleepOptions,
+    translation = JustSleepIgnoreLastSlept,
+}
+
+option JustSleep.ignorePain
+{
+    type = boolean, default = true,
+    page = JustSleepOptions,
+    translation = JustSleepIgnorePain,
+}
+
+option JustSleep.ignorePanic
+{
+    type = boolean, default = true,
+    page = JustSleepOptions,
+    translation = JustSleepIgnorePanic,
+}
+
+option JustSleep.ignoreFatigue
+{
+    type = boolean, default = true,
+    page = JustSleepOptions,
+    translation = JustSleepIgnoreFatigue,
+}
+
+option JustSleep.ignoreZombies
+{
+    type = boolean, default = true,
+    page = JustSleepOptions,
+    translation = JustSleepIgnoreZombies,
+}
+
+option JustSleep.ignoreSmell
+{
+    type = boolean, default = true,
+    page = JustSleepOptions,
+    translation = JustSleepIgnoreSmell,
+}
+
+option JustSleep.extraFatigueReduction
+{
+    type = integer, min = 0, max = 25, default = 0,
+    page = JustSleepOptions,
+    translation = JustSleepExtraFatigueReduction,
+}
+
+option JustSleep.serverAutoWake
+{
+    type = boolean, default = false,
+    page = JustSleepOptions,
+    translation = JustSleepServerAutoWake,
+}
